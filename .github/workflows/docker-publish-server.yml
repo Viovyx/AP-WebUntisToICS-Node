@@ -10,7 +10,9 @@ on:
     branches: ["main"]
     # Publish semver tags as releases.
     tags: ["v*.*.*"]
-    paths: "server/**"
+    paths:
+      - "server/**"
+      - ".github/workflows/docker-publish-server.yml"
   pull_request:
     branches: ["main"]
     paths: "server/**"
